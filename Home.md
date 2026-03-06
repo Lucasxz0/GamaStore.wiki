@@ -1,1 +1,1 @@
-Welcome to the GamaStore wiki!
+Seja bem vindo ao GamaStore!
