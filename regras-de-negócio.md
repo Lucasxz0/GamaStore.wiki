@@ -1,4 +1,4 @@
-* RdN1: uma camisa só pode ser vendida se tiver estoque da camisa escolhida disponível
+* RdN1: ma camisa só pode ser vendida caso exista estoque disponível
 
 * RdN2: cada camisa deve possuir tamanho (P, M, G ou GG)
 
