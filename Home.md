@@ -1,1 +1,1 @@
-Welcome to the GamaStore wiki!
+Bem vindo ao Gama Clínica wiki!
