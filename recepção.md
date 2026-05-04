@@ -1,1 +1,1 @@
-Seja bem vindo ao GamaStore!
+Seja bem vindo ao Gama Clínica!
