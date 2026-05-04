@@ -1,3 +1,3 @@
-O objetivo do sistema GamaStore é ajudar na venda online de camisas do time Gama, permitindo que clientes visualizem as camisas disponíveis, escolham tamanho e modelo, realizem pedidos e acompanhem suas compras.
+O objetivo do sistema Gama Clínica é facilitar o agendamento de consultas médicas online, permitindo que pacientes visualizem os médicos disponíveis, escolham especialidade, data e horário, realizem agendamentos e acompanhem suas consultas.
 
-O sistema também permite que administradores personalizem o catálogo de camisas, atualizem o estoque e controlem os pedidos realizados.
+O sistema também permite que administradores gerenciem o cadastro de médicos, organizem os horários disponíveis e controlem os agendamentos realizados.
