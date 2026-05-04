@@ -12,22 +12,22 @@ O objetivo é garantir que o sistema funcione de forma adequada, oferecendo boa 
 
 # Atributos Relevantes
 
-* Usabilidade: a usabilidade é importante porque o sistema será utilizado por clientes que desejam comprar camisas online. Por isso, a interface precisa ser simples e fácil de usar
+* Usabilidade: a usabilidade é importante porque o sistema será utilizado por pacientes que desejam agendar consultas online. Por isso, a interface precisa ser simples e fácil de usar
 
-* Confiabilidade: o sistema deve funcionar corretamente durante o processo de compra, evitando falhas que possam impedir a realização de pedidos
+* Confiabilidade: o sistema deve funcionar corretamente durante o processo de agendamento, evitando falhas que possam impedir a marcação de consultas
 
 * Desempenho: o tempo de resposta das páginas deve ser rápido para garantir uma boa experiência para o usuário
 
-* Segurança: como o sistema possui cadastro de usuários e dados de pedidos, é necessário proteger essas informações contra acessos não autorizados
+* Segurança: como o sistema possui cadastro de pacientes e dados de consultas, é necessário proteger essas informações contra acessos não autorizados
 
 * Manutenibilidade:  sistema deve permitir correções e melhorias de forma rápida, facilitando a manutenção do código
 
 # Metas quantitativas
 
-* usabilidade: pelo menos 80% dos usuários devem conseguir finalizar a compra sem problemas
-* confiabilidade: o site deve apresentar poucas falhas
-* desempenho: o site deve carregar as paginas em ate 2 segundos
-* segurança: o site nao pode ter nenhuma vulnerabilidade
+* usabilidade: pelo menos 80% dos usuários devem conseguir finalizar o agendamento sem problemas
+* confiabilidade: o sistema deve apresentar poucas falhas
+* desempenho: o sistema deve carregar as paginas em ate 2 segundos
+* segurança: o sistema nao pode ter nenhuma vulnerabilidade
 * manutenbilidade: correção dos erros em ate 1 dia
 
 # Metodologia para validação do indice obtido
@@ -39,8 +39,8 @@ Também será analisado o tempo de resposta do sistema e possíveis falhas. Os r
 # Métricas
 
 * tempo de resposta: tempo que o sistema leva para responder a uma ação de um usuario
-* taxa de erro: quantidade de erros que o site apresenta
-* taxa de sucesso: quantidade de usuarios que conseguem concluir a compra sem problemas
+* taxa de erro: quantidade de erros que o sistema apresenta
+* taxa de sucesso: quantidade de pacientes que conseguem concluir o agendamento sem problemas
 * numero de vulnerabilidade: quantidade de falhas encontradas
 * tempo de manutenbilidade: tempo levado para corrigir um erro 
 
@@ -54,9 +54,6 @@ Também será analisado o tempo de resposta do sistema e possíveis falhas. Os r
 
 # procedimentos de medição
 
-* Testes em larga escala: simular muitos usuários acessando o sistema ao mesmo tempo para avaliar o desempenho
+* Testes em larga escala: simular muitos pacientes acessando o sistema ao mesmo tempo para avaliar o desempenho
 * Testes de segurança especializados: empresas poderiam realizar testes de invasão para identificar possíveis vulnerabilidades.
 * Monitoramento contínuo do sistema: ferramentas profissionais poderiam acompanhar o sistema em tempo real para identificar falhas e problemas de desempenho.
-
-
-
