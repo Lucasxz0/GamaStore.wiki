@@ -65,3 +65,111 @@ RPN: Número de Prioridade de Risco (S × O × D).
 | FM01 | Falha no login válido | 96 |
 | FM04 | Cadastro não salvo | 108 |
 | FM08 | Data passada aceita | 112 |
+
+## Modelagem dos Testes de Controle
+
+Os testes abaixo foram modelados a partir dos modos de falha identificados na análise FMEA, com o objetivo de validar os controles propostos para reduzir os riscos do sistema.
+
+### CT-FM01 – Autenticação Válida
+
+**Referência FMEA:** FM01
+
+**Objetivo:** Verificar se um usuário válido consegue acessar o sistema.
+
+**Pré-condição:** Usuário cadastrado.
+
+**Entradas:**
+
+* E-mail válido
+* Senha válida
+
+**Resultado Esperado:**
+O sistema deve permitir o acesso ao painel principal.
+
+---
+
+### CT-FM05 – Validação de CPF Duplicado
+
+**Referência FMEA:** FM05
+
+**Objetivo:** Garantir que o sistema não permita o cadastro de pacientes com CPF já existente.
+
+**Pré-condição:** CPF previamente cadastrado.
+
+**Entradas:**
+
+* CPF já registrado
+
+**Resultado Esperado:**
+O sistema deve bloquear o cadastro e exibir mensagem informando duplicidade.
+
+---
+
+### CT-FM06 – Conflito de Horário
+
+**Referência FMEA:** FM06
+
+**Objetivo:** Garantir que horários ocupados não possam ser reservados novamente.
+
+**Pré-condição:** Existir consulta previamente agendada.
+
+**Entradas:**
+
+* Mesmo médico
+* Mesmo dia
+* Mesmo horário
+
+**Resultado Esperado:**
+O sistema deve impedir o novo agendamento.
+
+---
+
+### CT-FM13 – Envio de Lembretes
+
+**Referência FMEA:** FM13
+
+**Objetivo:** Verificar o envio automático de lembretes para consultas futuras.
+
+**Pré-condição:** Consulta confirmada.
+
+**Entradas:**
+
+* Consulta futura
+* Contato válido
+
+**Resultado Esperado:**
+O lembrete deve ser enviado ao paciente.
+
+---
+
+### CT-FM16 – Controle de Permissões
+
+**Referência FMEA:** FM16
+
+**Objetivo:** Validar o bloqueio de acesso a áreas restritas.
+
+**Pré-condição:** Usuário autenticado sem privilégios administrativos.
+
+**Entradas:**
+
+* Tentativa de acesso ao painel administrativo
+
+**Resultado Esperado:**
+O sistema deve negar o acesso e exibir mensagem de permissão insuficiente.
+
+---
+
+### CT-FM17 – Restauração de Backup
+
+**Referência FMEA:** FM17
+
+**Objetivo:** Validar a recuperação dos dados por meio do backup.
+
+**Pré-condição:** Existência de arquivo de backup válido.
+
+**Entradas:**
+
+* Arquivo de backup
+
+**Resultado Esperado:**
+O sistema deve restaurar integralmente as informações armazenadas.
