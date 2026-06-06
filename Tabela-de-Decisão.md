@@ -68,3 +68,79 @@
 | Análise de Valor Limite | 8 |
 | Tabela de Decisão | 12 |
 | Total Geral | 30 |
+
+# Modelagem dos Casos de Teste - Tabela de Decisão
+
+## CT-TD01 – Usuário Existente com Senha Correta
+
+**Referência:** TD01
+
+**Condições:**
+
+* Usuário cadastrado = Sim
+* Senha correta = Sim
+
+**Passos:**
+
+1. Informar usuário existente.
+2. Informar senha correta.
+3. Clicar em entrar.
+
+**Resultado Esperado:**
+Sistema redireciona para o painel principal.
+
+---
+
+## CT-TD02 – Usuário Existente com Senha Incorreta
+
+**Referência:** TD02
+
+**Condições:**
+
+* Usuário cadastrado = Sim
+* Senha correta = Não
+
+**Passos:**
+
+1. Informar usuário existente.
+2. Informar senha incorreta.
+3. Clicar em entrar.
+
+**Resultado Esperado:**
+Sistema exibe mensagem de erro e nega acesso.
+
+---
+
+## CT-TD03 – Usuário Inexistente com Senha Correta
+
+**Condições:**
+
+* Usuário cadastrado = Não
+* Senha correta = Sim
+
+**Passos:**
+
+1. Informar usuário inexistente.
+2. Informar senha válida.
+3. Clicar em entrar.
+
+**Resultado Esperado:**
+Sistema nega acesso.
+
+---
+
+## CT-TD04 – Usuário Inexistente com Senha Incorreta
+
+**Condições:**
+
+* Usuário cadastrado = Não
+* Senha correta = Não
+
+**Passos:**
+
+1. Informar usuário inexistente.
+2. Informar senha incorreta.
+3. Clicar em entrar.
+
+**Resultado Esperado:**
+Sistema nega acesso e exibe mensagem de erro.
